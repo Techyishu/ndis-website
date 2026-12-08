@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
             userAgent: '*',
             allow: '/',
         },
-        sitemap: 'https://www.evercare.com.au/sitemap.xml',
+        sitemap: 'https://evercarecommunity.com.au/sitemap.xml',
     };
 }

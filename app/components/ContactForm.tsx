@@ -57,7 +57,7 @@ export default function ContactForm() {
             } else {
                 setSubmitStatus("error");
             }
-        } catch (error) {
+        } catch {
             setSubmitStatus("error");
         } finally {
             setSubmitting(false);
@@ -216,7 +216,7 @@ export default function ContactForm() {
                         <p className="text-xs text-gray-500">Minimum 10 characters required</p>
                     </div>
 
-                    {/* Submit Button - Enhanced CTA */}
+                    {/* Submit */}
                     <button
                         type="submit"
                         disabled={submitting}

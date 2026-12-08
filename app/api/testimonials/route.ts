@@ -73,7 +73,7 @@ export async function DELETE(request: NextRequest) {
       return NextResponse.json({ error: 'ID is required' }, { status: 400 });
     }
 
-    // Permanently delete the testimonial using anon key
+    // Permanently delete the testimonial
     const { error } = await supabase
       .from('testimonials')
       .delete()

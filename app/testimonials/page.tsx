@@ -1,4 +1,3 @@
-import Link from "next/link";
 import TestimonialsList from "../components/TestimonialsList";
 import CTASection from "../components/CTASection";
 

@@ -33,7 +33,7 @@ export default function PrivacyPage() {
                     </p>
                 </div>
 
-                {/* Table of Contents - Optional but helpful */}
+                {/* Table of Contents */}
                 <div className="bg-muted rounded-lg p-6 mb-12">
                     <h3 className="text-xl font-bold text-gray-900 mb-4">Table of Contents</h3>
                     <ul className="space-y-2 text-base">
@@ -376,8 +376,8 @@ export default function PrivacyPage() {
                             <h3 className="text-xl font-bold text-gray-800 mb-4">11.1 Amendments to this Policy</h3>
                             <p className="text-lg leading-relaxed">
                                 This Policy was last amended on <strong>29th May 2025</strong>. We may update it periodically to reflect changes in laws, technology, or our business practices. The most current version is available at{" "}
-                                <a href="https://www.evercarecommunity.com.au/privacy-policy/" className="text-primary-dark hover:underline font-medium">
-                                    www.evercarecommunity.com.au/privacy-policy/
+                                <a href="https://evercarecommunity.com.au/privacy" className="text-primary-dark hover:underline font-medium">
+                                    www.evercarecommunity.com.au/privacy
                                 </a>
                             </p>
                         </div>
@@ -412,8 +412,8 @@ export default function PrivacyPage() {
                                     </div>
                                     <div className="flex items-start">
                                         <span className="font-semibold min-w-[120px]">Webform:</span>
-                                        <a href="https://www.evercarecommunity.com.au/contact-us" className="text-primary-dark hover:underline">
-                                            www.evercarecommunity.com.au/contact-us
+                                        <a href="https://evercarecommunity.com.au/contact" className="text-primary-dark hover:underline">
+                                            www.evercarecommunity.com.au/contact
                                         </a>
                                     </div>
                                 </div>

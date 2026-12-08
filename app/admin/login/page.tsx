@@ -16,7 +16,6 @@ export default function AdminLogin() {
     setLoading(true);
 
     try {
-      // Simple authentication - in production, use proper auth
       const response = await fetch("/api/admin/login", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -31,7 +30,7 @@ export default function AdminLogin() {
       } else {
         setError(data.error || "Invalid credentials");
       }
-    } catch (err) {
+    } catch {
       setError("An error occurred. Please try again.");
     } finally {
       setLoading(false);

@@ -1,5 +1,3 @@
-import Link from "next/link";
-import Image from "next/image";
 import ImagePlaceholder from "../components/ImagePlaceholder";
 import CTASection from "../components/CTASection";
 import { Metadata } from "next";

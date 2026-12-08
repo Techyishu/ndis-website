@@ -54,7 +54,7 @@ export default function AdminContactSubmissions() {
       if (response.ok) {
         fetchSubmissions();
       }
-    } catch (error) {
+    } catch {
       alert("Error updating submission");
     }
   };
@@ -66,7 +66,7 @@ export default function AdminContactSubmissions() {
       if (response.ok) {
         fetchSubmissions();
       }
-    } catch (error) {
+    } catch {
       alert("Error deleting submission");
     }
   };

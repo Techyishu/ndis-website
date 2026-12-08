@@ -74,7 +74,6 @@ export default async function Home() {
 
             {/* Stats Bar */}
             <section className="py-16 sm:py-20 md:py-24 relative overflow-hidden" style={{ background: 'linear-gradient(135deg, #026189 0%, #3B6889 100%)' }}>
-                {/* Decorative Elements */}
                 <div className="absolute top-0 left-0 w-64 h-64 bg-white/10 rounded-full blur-3xl -translate-y-1/2 -translate-x-1/2"></div>
                 <div className="absolute bottom-0 right-0 w-48 h-48 bg-white/10 rounded-full blur-2xl translate-y-1/2 translate-x-1/2"></div>
 
@@ -155,10 +154,8 @@ export default async function Home() {
                                 className="object-cover group-hover:scale-105 transition-transform duration-700"
                                 sizes="(max-width: 768px) 100vw, 50vw"
                             />
-                            {/* Warm Gradient Overlay */}
                             <div className="absolute inset-0 bg-gradient-to-t from-primary/30 via-transparent to-transparent"></div>
 
-                            {/* Trust Badge - Always Visible */}
                             <div className="absolute bottom-6 left-6 right-6 bg-white/95 backdrop-blur-sm rounded-xl shadow-lg p-4">
                                 <div className="flex items-center gap-4">
                                     <div className="w-12 h-12 bg-gradient-to-br from-primary to-secondary rounded-xl flex items-center justify-center flex-shrink-0">
@@ -191,10 +188,8 @@ export default async function Home() {
                         {/* Service Card 1 - Core Supports */}
                         <Link href="/services/core-supports" className="group block animate-fade-in-up delay-100">
                             <div className="relative bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 border-2 border-gray-100 hover:border-primary transform hover:-translate-y-2 h-full">
-                                {/* Gradient Background Accent */}
                                 <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-primary/10 to-transparent rounded-bl-full"></div>
 
-                                {/* Icon */}
                                 <div className="relative w-16 h-16 bg-gradient-to-br from-primary to-primary-dark rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 group-hover:rotate-3 transition-all shadow-lg">
                                     <svg className="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
@@ -218,10 +213,8 @@ export default async function Home() {
                         {/* Service Card 2 - Capacity Building */}
                         <Link href="/services/capacity-building" className="group block animate-fade-in-up delay-200">
                             <div className="relative bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 border-2 border-gray-100 hover:border-secondary transform hover:-translate-y-2 h-full">
-                                {/* Gradient Background Accent */}
                                 <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-secondary/10 to-transparent rounded-bl-full"></div>
 
-                                {/* Icon */}
                                 <div className="relative w-16 h-16 bg-gradient-to-br from-secondary to-secondary-dark rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 group-hover:rotate-3 transition-all shadow-lg">
                                     <svg className="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" />
@@ -245,10 +238,8 @@ export default async function Home() {
                         {/* Service Card 3 - Community Access */}
                         <Link href="/services/core-supports#community" className="group block animate-fade-in-up delay-300">
                             <div className="relative bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 border-2 border-gray-100 hover:border-accent transform hover:-translate-y-2 h-full">
-                                {/* Gradient Background Accent */}
                                 <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-accent/10 to-transparent rounded-bl-full"></div>
 
-                                {/* Icon */}
                                 <div className="relative w-16 h-16 bg-gradient-to-br from-accent to-accent-hover rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 group-hover:rotate-3 transition-all shadow-lg">
                                     <svg className="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
@@ -283,7 +274,6 @@ export default async function Home() {
                     </div>
 
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-                        {/* Step 1 */}
                         <div className="relative text-center animate-fade-in-up delay-100">
                             <div className="w-14 h-14 bg-primary text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-6 shadow-lg">
                                 1
@@ -294,7 +284,6 @@ export default async function Home() {
                             </p>
                         </div>
 
-                        {/* Step 2 */}
                         <div className="relative text-center animate-fade-in-up delay-200">
                             <div className="w-14 h-14 bg-secondary text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-6 shadow-lg">
                                 2
@@ -305,7 +294,6 @@ export default async function Home() {
                             </p>
                         </div>
 
-                        {/* Step 3 */}
                         <div className="relative text-center animate-fade-in-up delay-300">
                             <div className="w-14 h-14 bg-accent text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-6 shadow-lg">
                                 3

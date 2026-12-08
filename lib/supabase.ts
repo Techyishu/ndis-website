@@ -12,7 +12,7 @@ function getClient(): SupabaseClient {
   return _client;
 }
 
-// Proxy so existing supabase.auth.* and supabase.from() calls work unchanged
+// Lazily create the browser client on first use
 export const supabase: SupabaseClient = new Proxy({} as SupabaseClient, {
   get(_, prop: string | symbol) {
     return getClient()[prop as keyof SupabaseClient];

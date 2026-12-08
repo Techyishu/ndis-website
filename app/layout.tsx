@@ -24,9 +24,9 @@ export default function RootLayout({
     "@type": "MedicalBusiness",
     "name": "EverCare Community Support",
     "description": "NDIS registered provider in Melbourne and Victoria offering nurse-led disability support services",
-    "url": "https://www.evercare.com.au",
-    "logo": "https://www.evercare.com.au/images/WhatsApp_Image_2025-11-09_at_17.33.01__4_-removebg-preview.png",
-    "image": "https://www.evercare.com.au/images/WhatsApp_Image_2025-11-09_at_17.33.01__4_-removebg-preview.png",
+    "url": "https://evercarecommunity.com.au",
+    "logo": "https://evercarecommunity.com.au/images/evercare-logo.png",
+    "image": "https://evercarecommunity.com.au/images/evercare-logo.png",
     "telephone": "03 7303 7203",
     "email": "support@evercarecommunity.com.au",
     "address": {

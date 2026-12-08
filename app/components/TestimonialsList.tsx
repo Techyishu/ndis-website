@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import ImagePlaceholder from "./ImagePlaceholder";
 
 interface Testimonial {
   id: string;
@@ -47,7 +46,7 @@ export default function TestimonialsList() {
 
   return (
     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-      {testimonials.map((testimonial, index) => (
+      {testimonials.map((testimonial) => (
         <div
           key={testimonial.id}
           className="group bg-white rounded-xl border border-gray-200 shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden hover:border-primary/50 transform hover:-translate-y-1"
